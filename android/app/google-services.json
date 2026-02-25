@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121263824258",
+    "project_id": "studentmsystem-ff331",
+    "storage_bucket": "studentmsystem-ff331.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121263824258:android:cd72e1055de76e660f439b",
+        "android_client_info": {
+          "package_name": "com.example.student_m_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl4mi_3RTn3OzXnaMfdXQaSbBpwCGyh1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
